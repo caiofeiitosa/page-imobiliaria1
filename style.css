@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: Tahoma;
+
+}
+
+.secao {
+    text-align: center;
+    padding: 30px 0px;
+
+}
+
+.topo {
+    /*div 1*/
+    background-color: #afddfb;
+}
+
+.topo img {
+    /*div 1*/
+    width: 150px;
+}
+
+.topo a {
+    /*div 1*/
+    font-size: 18px;
+    margin: 0px 10px;
+    color: #1d1d1d;
+}
+
+.topo p {
+    /*div 1*/
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.banner {
+    /*div 2*/
+    margin-top: 50px;
+    padding-top: 0px;
+    text-align: center;
+}
+
+.imagem {
+    width: 450px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #fff;
+    font-size: 28px;
+    line-height: 42px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #1c81c0;
+    font-weight: normal;
+    margin-top: 0px;
+}
+
+.texto-azul {
+    color: #1d80c1;
+    font-weight: bold;
+}
+
+.paragrafo {
+    width: 980px;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 28px;
+    margin: 10px auto;
+}
+
+.servicos {
+    background-color: #1d80c1;
+    text-align: center;
+    font-size: 22px;
+    margin: 0 auto;
+}
+
+.servicos p {
+    width: 700px;
+    margin: 0 auto;
+    /*centralização*/
+    color: #fff;
+    line-height: 42px;
+    font-size: 22px;
+}
+
+.servicos ul {
+    width: 135px;
+    margin: 40px auto;
+}
+
+.servicos li {
+    color: #fff;
+    line-height: 42px;
+    font-size: 22px;
+    text-align: left;
+}
+
+.text-amarelo {
+    color: #fff81b;
+    font-weight: bold;
+}
+
+.corretores h3 {
+    font-size: 28px;
+    color: #1d80c1;
+
+}
+
+.contato ul {
+    width: 240px;
+    margin: 40px auto;
+    list-style-type: none;
+    line-height: 42px;
+
+}
+
+.contato {
+    background-color: #1d80c1;
+
+}
+
+.contato p {
+    background-color: #1d1d1d;
+    color: #fff;
+    padding: 15px;
+    width: 980px;
+    margin: 30px auto;
+    text-align: justify;
+    font-size: 18px;
+}
+
+.contato a {
+    background-color: #fff;
+    color: #1d80c1;
+    border-radius: 7px;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+    padding: 3px 5px  ;
+}
+
